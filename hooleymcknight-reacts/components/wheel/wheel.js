@@ -10,7 +10,7 @@ const Wheel = (props) => {
   if (sliceCount !== gamesData.length) setSliceCount(gamesData.length);
   if (data !== gamesData) setData(gamesData);
 
-  const imagePath = props.page === 'tabletop-games' ? 'https://hooleymcknight.com/tabletop-games/tiles/' : 'https://hooleymcknight.com/jackbox-wheel/jackbox-tiles/';
+  const imagePath = props.page === 'tabletop-games' ? 'https://hooleymcknight.com/tabletop-games/tiles/' : '/jackbox-wheel/jackbox-tiles/';
 
   useEffect(() => {
     const setUpSlices = (sliceCount) => {

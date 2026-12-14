@@ -529,6 +529,156 @@
       "min_players": 3,
       "max_players": 8,
       "pack": "Naughty Pack"
+    },
+    {
+      "title": "Doominate",
+      "image": "doominate.png",
+      "description": "Build on someone else's joke. Make it worse? Not in all caps.",
+      "category": "word",
+      "playStyle": "competitive",
+      "min_players": 3,
+      "max_players": 8,
+      "pack": 11
+    },
+    {
+      "title": "Hear Say",
+      "image": "hear-say.png",
+      "description": "???",
+      "category": "judging",
+      "playStyle": "competitive",
+      "min_players": 2,
+      "max_players": 8,
+      "pack": 11
+    },
+    {
+      "title": "Cookie Haus",
+      "image": "cookie-haus.png",
+      "description": "Design a better cookie.",
+      "category": "drawing",
+      "playStyle": "competitive",
+      "min_players": 3,
+      "max_players": 8,
+      "pack": 11
+    },
+    {
+      "title": "Suspectives",
+      "image": "suspectives.png",
+      "description": "Guess who burned down the abandoned building on the corner",
+      "category": "bluffing",
+      "playStyle": "mixed",
+      "min_players": 4,
+      "max_players": 8,
+      "pack": 11
+    },
+    {
+      "title": "Legends of Trivia",
+      "image": "legends-of-trivia.png",
+      "description": "DnD trivia",
+      "category": "trivia",
+      "playStyle": "cooperative",
+      "min_players": 1,
+      "max_players": 6,
+      "pack": 11
+    },
+    {
+      "title": "HILO",
+      "image": "ss_hilo.png",
+      "description": "Guess all the things that fit in your nostril.",
+      "category": "word",
+      "playStyle": "competitive",
+      "min_players": 2,
+      "max_players": 10,
+      "pack": "Survey Scramble"
+    },
+    {
+      "title": "Bounce",
+      "image": "ss_bounce.png",
+      "description": "Pong but you better guess the word REAL FAST",
+      "category": "word",
+      "playStyle": "mixed",
+      "min_players": 2,
+      "max_players": 10,
+      "pack": "Survey Scramble"
+    },
+    {
+      "title": "Squares",
+      "image": "ss_squares.png",
+      "description": "Tic tac toe but with words. Hatchet hatchet hatchet",
+      "category": "word",
+      "playStyle": "mixed",
+      "min_players": 2,
+      "max_players": 10,
+      "pack": "Survey Scramble"
+    },
+    {
+      "title": "Dares",
+      "image": "ss_dares.png",
+      "description": "Is your dad more angry than bald?",
+      "category": "word",
+      "playStyle": "competitive",
+      "min_players": 2,
+      "max_players": 10,
+      "pack": "Survey Scramble"
+    },
+    {
+      "title": "Dash",
+      "image": "ss_dash.png",
+      "description": "Whoever made this survey never owned a home.",
+      "category": "word",
+      "playStyle": "competitive",
+      "min_players": 3,
+      "max_players": 8,
+      "pack": "Survey Scramble"
+    },
+    {
+      "title": "We Forgot a Card",
+      "image": "we-forgot-a-card.png",
+      "description": "???",
+      "category": "judging",
+      "playStyle": "competitive",
+      "min_players": 3,
+      "max_players": 8,
+      "pack": 12
+    },
+    {
+      "title": "Megapals",
+      "image": "megapals.png",
+      "description": "???",
+      "category": "word cooperative",
+      "playStyle": "cooperative",
+      "min_players": 3,
+      "max_players": 8,
+      "pack": 12
+    },
+    {
+      "title": "Debate and Switch",
+      "image": "debate-and-switch.png",
+      "description": "???",
+      "category": "improv",
+      "playStyle": "competitive",
+      "min_players": 2,
+      "max_players": 8,
+      "pack": 12
+    },
+    {
+      "title": "Hyperface",
+      "image": "hyperface.png",
+      "description": "???",
+      "category": "drawing",
+      "playStyle": "competitive",
+      "min_players": 3,
+      "max_players": 8,
+      "pack": 12
+    },
+    {
+      "title": "Idol Factions",
+      "image": "idol-factions.png",
+      "description": "???",
+      "category": "trivia",
+      "playStyle": "mixed",
+      "min_players": 2,
+      "max_players": 8,
+      "pack": 12
     }
   ]
 }

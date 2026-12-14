@@ -40,7 +40,7 @@ const GamesList = (props) => {
               data-valid-player-count={x['min_players'] <= props.numberOfPlayers && x['max_players'] >= props.numberOfPlayers}
               // data-available={`${props.availableGames.includes(x)}`}
               style={{
-                backgroundImage: `url(https://hooleymcknight.com/jackbox-wheel/jackbox-tiles/${x.image})`,
+                backgroundImage: `url(/jackbox-wheel/jackbox-tiles/${x.image})`,
                 backgroundSize: 'cover',
                 backgroundPosition: 'center',
                 backgroundBlendMode: 'lighten',
